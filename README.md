@@ -2,15 +2,13 @@
 Calculates how much interest you will acrue based on a principal, APR, and fixed monthly payment
 
 ## build
-setup the build folder (only needed once)
+`cmake -S . -B build`: setup the build folder (only needed once)
 
-`cmake -S . -B build`
+`cmake --build build`: build (run on code change)
 
-build (run on code change)
-
-`cmake --build build`
+`build/mortgage`: output executable
 
 ## usage
-`./mortgage <principal> <APR> <monthly payment>`
+`./build/mortgage <principal> <APR> <monthly payment>`
 
 Fiddle around with the numbers to see how much money you could save by budgeting a little better or refinancing
