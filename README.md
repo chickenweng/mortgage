@@ -1,0 +1,6 @@
+### Mortgage Calculator
+Calculates how much interest you will acrue based on a principal, APR, and fixed monthly payment
+
+## Usage
+`./mortgage <principal> <APR> <monthly payment>`
+Fiddle around with the numbers to see how much money you could save by budgeting a little better or refinancing
