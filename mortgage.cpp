@@ -25,7 +25,7 @@ int main(int argc, char *argv[])
         "%\n\tMonthly Rate (APR/12): " << monthlyRate*100 << \
         "%\n\tMonthly Payment: $" << budget << "\n";
 
-    while(remainingPrincipal > 0)
+    while(remainingPrincipal > 0 && months < 600)
     {
         months++;
         thisMonthInterest = remainingPrincipal * monthlyRate;
@@ -36,6 +36,12 @@ int main(int argc, char *argv[])
             "\t\tMonth's Interest: $" << thisMonthInterest << "\n"\
             "\t\tPrincipal Remaining: $" << remainingPrincipal <<  "\n" \
             "\t\tPrincipal Payment: $" << (budget - thisMonthInterest) << "\n";
+    }
+
+    if(remainingPrincipal > 0)
+    {
+        cout << "You have failed to pay this off in under 50 years\n";
+        return 1;
     }
 
     cout << "Total interest = $" << totalInterest << "\n";
