@@ -10,7 +10,7 @@ build (run on code change)
 
 `cmake --build build`
 
-## Usage
+## usage
 `./mortgage <principal> <APR> <monthly payment>`
 
 Fiddle around with the numbers to see how much money you could save by budgeting a little better or refinancing
